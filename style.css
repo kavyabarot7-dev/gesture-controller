@@ -1,0 +1,33 @@
+body {
+  text-align: center;
+  font-family: Arial, sans-serif;
+  background-color: #f2f2f2;
+}
+
+h1 {
+  color: #333;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 16px;
+  background-color: green;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+#webcam-container {
+  margin-top: 20px;
+}
+
+#label-container {
+  margin-top: 20px;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+#player {
+  margin-top: 30px;
+}
